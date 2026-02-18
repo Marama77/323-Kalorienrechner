@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>323 Kalorienrechner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="flex flex-col items-center mt-10 font-sans bg-gray-100">
+
+<header class="bg-gray-900 text-white w-full shadow-md mb-6">
+    <div class="max-w-4xl mx-auto flex justify-between items-center px-6 py-4">
+        <h1 class="text-xl font-bold tracking-wide">🔥 Kalorienrechner</h1>
+        <p class="text-sm text-gray-300">Functional JavaScript</p>
+    </div>
+</header>
+
+<div class="bg-white p-6 rounded shadow w-full max-w-2xl">
+
+    <!-- Input -->
+    <div class="flex gap-2 mb-4">
+        <input id="name" type="text" placeholder="Menü / Lebensmittel"
+            class="border p-2 rounded w-1/2">
+        <input id="calories" type="number" placeholder="Kalorien"
+            class="border p-2 rounded w-1/4">
+        <button id="add"
+            class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded">
+            Hinzufügen
+        </button>
+    </div>
+
+    <!-- Table -->
+    <table class="w-full border">
+        <thead class="bg-gray-200">
+            <tr>
+                <th class="p-2 text-left">Menü</th>
+                <th class="p-2 text-left">Kalorien</th>
+                <th class="p-2">Aktion</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+
+        <!-- Total -->
+        <tfoot class="bg-gray-100 font-bold">
+            <tr>
+                <td class="p-2">Total</td>
+                <td id="totalCalories" class="p-2">0</td>
+                <td></td>
+            </tr>
+        </tfoot>
+    </table>
+</div>
+<footer class="text-gray-900 text-center py-4">
+    <p class="text-sm">
+        © 2026 323-Kalorienzähler-App · Marianne Stieber · Built with Tailwind & JavaScript
+    </p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
